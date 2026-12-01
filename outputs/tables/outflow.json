@@ -1,0 +1,31 @@
+{
+  "export_split": {
+    "original_covered": {
+      "freezes": 2546,
+      "movers": 99,
+      "million_usdt": 50.78
+    },
+    "recovered": {
+      "freezes": 563,
+      "movers": 19,
+      "million_usdt": 37.87,
+      "distinct_addresses": 560
+    },
+    "combined": {
+      "freezes": 3109,
+      "movers": 118,
+      "million_usdt": 88.66,
+      "mover_pct": 3.795
+    },
+    "capped_histories": 45,
+    "count_upper_endpoint_pct": 5.243
+  },
+  "complete_logs": {
+    "ledger_window": {
+      "freezes": 3109,
+      "movers": 122,
+      "million_usdt": 89.07,
+      "mover_pct": 3.924
+    }
+  }
+}

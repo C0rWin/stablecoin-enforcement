@@ -1,0 +1,9 @@
+{
+  "illustration": {
+    "kappa": 1.0,
+    "tau_min": 5.0,
+    "delay_budget_min": 5.0,
+    "kappa0_budget_min": 0.0
+  },
+  "delay_budget_counterexamples": 0
+}

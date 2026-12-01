@@ -1,0 +1,182 @@
+{
+  "raw/eth/donor_histories.json.gz": {
+    "bytes": 7421910,
+    "sha256": "290e7ef262b17735bac83d1abaef66ff09c1cefb2a4c2186b18961742261dd49"
+  },
+  "raw/eth/export_extract.json.gz": {
+    "bytes": 3966471,
+    "sha256": "ebd632d665e934b209928b80f8ccd447f01aef9db972ff0104d7b778b8796173"
+  },
+  "raw/eth/fetch_meta.json": {
+    "bytes": 75,
+    "sha256": "cd76dad414321de8bac76a4d676540177f2a45c3630436f500ddae9a84212255"
+  },
+  "raw/eth/histories.json.gz": {
+    "bytes": 26467787,
+    "sha256": "45065d6d79b56047f57707ab89997903816d8de787bb3611a4071519f509a46f"
+  },
+  "raw/eth/usdt_AddedBlackList.json.gz": {
+    "bytes": 369595,
+    "sha256": "59c23a4cb809b1427fe434999a5e6291f224ec36403c81fbdab515d5eb1a6c85"
+  },
+  "raw/eth/usdt_DestroyedBlackFunds.json.gz": {
+    "bytes": 158129,
+    "sha256": "ca55c54ea1922a8d33190915466c6493cf30736f861ae7834c26e324b3e1c47a"
+  },
+  "raw/eth/usdt_RemovedBlackList.json.gz": {
+    "bytes": 37007,
+    "sha256": "31c0e53a55674c6fff3fe0ae8e1418837030ac78f4a51d4b5021ab0c75c089b6"
+  },
+  "raw/eth/wallet_logs.json.gz": {
+    "bytes": 1649833,
+    "sha256": "74ddf11a9715cf4ff365b4e687638377327cb8783c77b71fb1a28ea8faa0a14b"
+  },
+  "raw/eth/wallet_txs.json.gz": {
+    "bytes": 1902469,
+    "sha256": "ac82a9fc03c95f5e5c093a48e09870db25baaf8c5661f5fb4b0ecc0d2162ce81"
+  },
+  "raw/eth/window_outflows.json.gz": {
+    "bytes": 221630,
+    "sha256": "56ec67055fd241b89e99d0fa4282eb6dcfcc5601a4cd8f57b292db4968bbfb64"
+  },
+  "raw/issuers/BUSD_checked_txs.json.gz": {
+    "bytes": 105922,
+    "sha256": "1ffc877c49daabd01980deb3b00241be7b074f11f1b1bea7dba692b9b766d746"
+  },
+  "raw/issuers/BUSD_freeze_logs.json.gz": {
+    "bytes": 29633,
+    "sha256": "6c17da5005e2ef48f2508c6c75ba4d4f4b048d15bb2215ba0b76a143ce21e391"
+  },
+  "raw/issuers/EURC_checked_txs.json.gz": {
+    "bytes": 87692,
+    "sha256": "f663bc6e36176ebf0bf7c251d6ab8ad0eca1f751739365d97e246a9224afbf5d"
+  },
+  "raw/issuers/EURC_freeze_logs.json.gz": {
+    "bytes": 77396,
+    "sha256": "6db11018a455769e8eb332acbed47cd1578623739b473e3d3181967e39f57889"
+  },
+  "raw/issuers/FDUSD_checked_txs.json.gz": {
+    "bytes": 45,
+    "sha256": "eee43367bc90a04662e06689a1b06c35739f15cad33f19e043a523372cb8b127"
+  },
+  "raw/issuers/FDUSD_freeze_logs.json.gz": {
+    "bytes": 45,
+    "sha256": "2ff620aee86d1003706635722cc0a310e45c73e3cb3d2c7840a8a3d5234e9678"
+  },
+  "raw/issuers/PAXG_checked_txs.json.gz": {
+    "bytes": 1494,
+    "sha256": "c8a757ee164a92cda6f84d1f433c14dede25478c85885cdf74666461fd654ebb"
+  },
+  "raw/issuers/PAXG_freeze_logs.json.gz": {
+    "bytes": 36068,
+    "sha256": "6045e7fabe21a8d3a568878abf6f588ee36884ebac313888c411d02e3bb32ae4"
+  },
+  "raw/issuers/PYUSD_checked_txs.json.gz": {
+    "bytes": 15715,
+    "sha256": "cfbded253f3773722fb1c1d1cde446f026c599fecc9f3cf951cd1ad8b2dd8ab8"
+  },
+  "raw/issuers/PYUSD_freeze_logs.json.gz": {
+    "bytes": 28146,
+    "sha256": "001daf9d5d2ed0eb3bd61fd9fc6504724ea4d078bbd00fc1c21d3d5a8b068128"
+  },
+  "raw/issuers/RLUSD_checked_txs.json.gz": {
+    "bytes": 14967,
+    "sha256": "de4e1ed11503f2d8da9766147e15e05e2d4f9824637238d1a1ea1cceb74f2fa7"
+  },
+  "raw/issuers/RLUSD_freeze_logs.json.gz": {
+    "bytes": 9400,
+    "sha256": "b6a64c6c0a1d77d63d41aba92323934d28f7ece1d42b67ab5758e7a336be9de3"
+  },
+  "raw/issuers/TUSD_checked_txs.json.gz": {
+    "bytes": 2121,
+    "sha256": "16e5e0a02a99c30e56c1721479780c6769979f938109b024e80cbd292cd1acc7"
+  },
+  "raw/issuers/TUSD_freeze_logs.json.gz": {
+    "bytes": 1044,
+    "sha256": "7951376a513d8af3080359fd531abd68e18dd86c2133b66b62398184145546e4"
+  },
+  "raw/issuers/USDC_checked_txs.json.gz": {
+    "bytes": 88510,
+    "sha256": "11e310f175f445823f39a103a3b911fb728c688cf87be8c4a1a7832081244136"
+  },
+  "raw/issuers/USDC_freeze_logs.json.gz": {
+    "bytes": 106675,
+    "sha256": "8c127d9f8d94bda9f17a73c0be2d0e861fc1b5cc3035d1a92f4865c17408d9fa"
+  },
+  "raw/issuers/USDP_checked_txs.json.gz": {
+    "bytes": 5705,
+    "sha256": "1cc5708cee8b10d534012510e8848ca1317ba605496b642e041b37b76574508e"
+  },
+  "raw/issuers/USDP_freeze_logs.json.gz": {
+    "bytes": 24831,
+    "sha256": "06617567c70d4ac47fc473ee1881a001e61e0e3305af1b6560bacd96a5e91bab"
+  },
+  "raw/issuers/USDT_checked_txs.json.gz": {
+    "bytes": 78937,
+    "sha256": "4857f0dd0183842b4db2f7cedd78b4c0916b81f39e8e1de254cf840420e7327d"
+  },
+  "raw/issuers/USDT_freeze_logs.json.gz": {
+    "bytes": 369915,
+    "sha256": "3d406642d3f8cf5660319743c7cd7c18083c653718f4384583c794695d32f422"
+  },
+  "raw/tron/block_tx_order.json.gz": {
+    "bytes": 231951,
+    "sha256": "c94fecac5c51144a85281901bd4dfc188a97a20798210b1d127494cba643c376"
+  },
+  "raw/tron/donor_histories.json.gz": {
+    "bytes": 32097861,
+    "sha256": "6f0da313b70c51b67e1d00f571b9cb0f4e29815ace4799411e4549136547d278"
+  },
+  "raw/tron/export_histories.json.gz": {
+    "bytes": 147498487,
+    "sha256": "2c1fc6b9ae85485f8c03f7c47a24d15e979a116bf3eaf324c6c57488c6b1af1c"
+  },
+  "raw/tron/fetch_meta.json": {
+    "bytes": 33,
+    "sha256": "ae6dfec111db125683c522cd164a7d1b4fa30ebe4e9585696222e83906840ab2"
+  },
+  "raw/tron/usdt_AddedBlackList.json.gz": {
+    "bytes": 653576,
+    "sha256": "061ce3fc4743a782291ffdb00b61ca1755186e8e8b0b503a71ff34cb6ca939f8"
+  },
+  "raw/tron/usdt_DestroyedBlackFunds.json.gz": {
+    "bytes": 106735,
+    "sha256": "bd1058b6b7e5365cbcc1b46fedf3e4ea1475ef6ca8765407d2b8dd3f6b6032f3"
+  },
+  "raw/tron/usdt_RemovedBlackList.json.gz": {
+    "bytes": 76880,
+    "sha256": "26c761a9d6c847779c66a596a2feee5b7370464d0a355a39399e4a7f5ba304c1"
+  },
+  "raw/tron/wallet_creation.json": {
+    "bytes": 81034,
+    "sha256": "adcbd7e48130691783a8957718f04de6f1ee6a370c04d52d49e8d5139ec52ece"
+  },
+  "raw/tron/wallet_events.json.gz": {
+    "bytes": 1430649,
+    "sha256": "a9b32289334f77ab23f99cc28891b2301a1ad3e3eeb78d3ada29c348c757681d"
+  },
+  "raw/tron/wallet_txs.json.gz": {
+    "bytes": 4859688,
+    "sha256": "1a1523ef9921277dfbba9b9436ed718358dabe6da968a56f56b8ae8f7913417d"
+  },
+  "authority/coalition_audit.json": {
+    "bytes": 27743,
+    "sha256": "86c30162504d484ab1e50b52383b17b80c100b916fb422f7ae6156cfc5bdfbd2"
+  },
+  "authority/coalition_matrix.json": {
+    "bytes": 4458,
+    "sha256": "52dd559117e82e0b3a5493be639c190d7b4ca948d8287b1565f442b0695c11de"
+  },
+  "authority/gate_logs.json": {
+    "bytes": 4284,
+    "sha256": "c65e553e2ee25159d08d03e515fff75884e4aa650ebbe74b404d8e27f8783c3b"
+  },
+  "authority/role_reads.json": {
+    "bytes": 12523,
+    "sha256": "b3a1d545e8f82dbda4b2c5d6fc67ae98df798355dcc5a4d971d5f3cd224655f5"
+  },
+  "authority/source_excerpts.json": {
+    "bytes": 10423,
+    "sha256": "e5bca1d2e0d9d4f1639785ad06f2b169cc0af79473cae6d8611ab9a29c49c506"
+  }
+}

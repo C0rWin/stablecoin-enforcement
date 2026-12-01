@@ -1,0 +1,91 @@
+{
+  "0xdac17f958d2ee523a2206206994597c13d831ec7": {
+    "contract": "TetherToken",
+    "compiler": "v0.4.18+commit.9cf6e910",
+    "source_sha256": "36bf0b5747dfe7f79a03c9bc09af63e93e352d3c61199fbf025fd2c962b485f8",
+    "excerpts": [
+      {
+        "head": "function addBlackList",
+        "sha256": "43dfec833d3c8e493c4e8c3ca7d81d73f24f26f7f42ca974c4fc365fd5e7b2db",
+        "text": "function addBlackList (address _evilUser) public onlyOwner {\r\n        isBlackListed[_evilUser] = true;\r\n        AddedBlackList(_evilUser);\r\n    }"
+      },
+      {
+        "head": "function removeBlackList",
+        "sha256": "205aa7e0ccb476635a474e4174b0b4138fd21101ac338123224cec049d05a8b2",
+        "text": "function removeBlackList (address _clearedUser) public onlyOwner {\r\n        isBlackListed[_clearedUser] = false;\r\n        RemovedBlackList(_clearedUser);\r\n    }"
+      },
+      {
+        "head": "function destroyBlackFunds",
+        "sha256": "8f4c6893cd4ad95750d03176a3804f246017a0dce213515fdfa48401510c7392",
+        "text": "function destroyBlackFunds (address _blackListedUser) public onlyOwner {\r\n        require(isBlackListed[_blackListedUser]);\r\n        uint dirtyFunds = balanceOf(_blackListedUser);\r\n        balances[_blackListedUser] = 0;\r\n        _totalSupply -= dirtyFunds;\r\n        DestroyedBlackFunds(_blackListedUser, dirtyFunds);\r\n    }"
+      },
+      {
+        "head": "function transfer(",
+        "sha256": "25acfa94cb33adb36ed3563b26f0bb6e857a50476a90ca6eac7ed3d55a899da1",
+        "text": "function transfer(address to, uint value) public;\r\n    event Transfer(address indexed from, address indexed to, uint value);\r\n}\r\n\r\n/**\r\n * @title ERC20 interface\r\n * @dev see https://github.com/ethereum/EIPs/issues/20\r\n */\r\ncontract ERC20 is ERC20Basic {\r\n    function allowance(address owner, address spender) public constant returns (uint);\r\n    function transferFrom(address from, address to, uint value) public;\r\n    function approve(address spender, uint value) public;\r\n    event Approval(address indexed owner, address indexed spender, uint value);\r\n}"
+      },
+      {
+        "head": "function transfer(",
+        "sha256": "9c65a99669e4a844ca8cb63adb381e8fae0e80980db44c81a0413c3460cb56da",
+        "text": "function transfer(address _to, uint _value) public onlyPayloadSize(2 * 32) {\r\n        uint fee = (_value.mul(basisPointsRate)).div(10000);\r\n        if (fee > maximumFee) {\r\n            fee = maximumFee;\r\n        }\r\n        uint sendAmount = _value.sub(fee);\r\n        balances[msg.sender] = balances[msg.sender].sub(_value);\r\n        balances[_to] = balances[_to].add(sendAmount);\r\n        if (fee > 0) {\r\n            balances[owner] = balances[owner].add(fee);\r\n            Transfer(msg.sender, owner, fee);\r\n        }\r\n        Transfer(msg.sender, _to, sendAmount);\r\n    }"
+      },
+      {
+        "head": "function transfer(",
+        "sha256": "65de9c0f0b11d96c97fd9981ce1843a5ef38c21261c2a3b1608487edf99f7e6f",
+        "text": "function transfer(address _to, uint _value) public whenNotPaused {\r\n        require(!isBlackListed[msg.sender]);\r\n        if (deprecated) {\r\n            return UpgradedStandardToken(upgradedAddress).transferByLegacy(msg.sender, _to, _value);\r\n        } else {\r\n            return super.transfer(_to, _value);\r\n        }\r\n    }"
+      },
+      {
+        "head": "function transferFrom(",
+        "sha256": "9b02f728bf3d2ccb562baab4b41d9b2ff2a253cf622effc9dff0e836c9a53c24",
+        "text": "function transferFrom(address from, address to, uint value) public;\r\n    function approve(address spender, uint value) public;\r\n    event Approval(address indexed owner, address indexed spender, uint value);\r\n}\r\n\r\n/**\r\n * @title Basic token\r\n * @dev Basic version of StandardToken, with no allowances.\r\n */\r\ncontract BasicToken is Ownable, ERC20Basic {\r\n    using SafeMath for uint;\r\n\r\n    mapping(address => uint) public balances;\r\n\r\n    // additional variables for use if transaction fees ever became necessary\r\n    uint public basisPointsRate = 0;\r\n    uint public maximumFee = 0;\r\n\r\n    /**\r\n    * @dev Fix for the ERC20 short address attack.\r\n    */\r\n    modifier onlyPayloadSize(uint size) {\r\n        require(!(msg.data.length < size + 4));\r\n        _;\r\n    }\r\n\r\n    /**\r\n    * @dev transfer token for a specified address\r\n    * @param _to The address to transfer to.\r\n    * @param _value The amount to be transferred.\r\n    */\r\n    function transfer(address _to, uint _value) public onlyPayloadSize(2 * 32) {\r\n        uint fee = (_value.mul(basisPointsRate)).div(10000);\r\n        if (fee > maximumFee) {\r\n            fee = maximumFee;\r\n        }\r\n        uint sendAmount = _value.sub(fee);\r\n        balances[msg.sender] = balances[msg.sender].sub(_value);\r\n        balances[_to] = balances[_to].add(sendAmount);\r\n        if (fee > 0) {\r\n            balances[owner] = balances[owner].add(fee);\r\n            Transfer(msg.sender, owner, fee);\r\n        }\r\n        Transfer(msg.sender, _to, sendAmount);\r\n    }\r\n\r\n    /**\r\n    * @dev Gets the balance of the specified address.\r\n    * @param _owner The address to query the the balance of.\r\n    * @return An uint representing the amount owned by the passed address.\r\n    */\r\n    function balanceOf(address _owner) public constant returns (uint balance) {\r\n        return balances[_owner];\r\n    }\r\n\r\n}"
+      },
+      {
+        "head": "function transferFrom(",
+        "sha256": "bf8bbbdce59513d8b17271a93ae95eaa213ff0481615f0767152d0db0e30d43a",
+        "text": "function transferFrom(address _from, address _to, uint _value) public onlyPayloadSize(3 * 32) {\r\n        var _allowance = allowed[_from][msg.sender];\r\n\r\n        // Check is not needed because sub(_allowance, _value) will already throw if this condition is not met\r\n        // if (_value > _allowance) throw;\r\n\r\n        uint fee = (_value.mul(basisPointsRate)).div(10000);\r\n        if (fee > maximumFee) {\r\n            fee = maximumFee;\r\n        }\r\n        if (_allowance < MAX_UINT) {\r\n            allowed[_from][msg.sender] = _allowance.sub(_value);\r\n        }\r\n        uint sendAmount = _value.sub(fee);\r\n        balances[_from] = balances[_from].sub(_value);\r\n        balances[_to] = balances[_to].add(sendAmount);\r\n        if (fee > 0) {\r\n            balances[owner] = balances[owner].add(fee);\r\n            Transfer(_from, owner, fee);\r\n        }\r\n        Transfer(_from, _to, sendAmount);\r\n    }"
+      },
+      {
+        "head": "function transferFrom(",
+        "sha256": "2ce460f0f6a5e54e9de0328fa41c8ffc5027525dedf22c2181f76ae6692f6832",
+        "text": "function transferFrom(address _from, address _to, uint _value) public whenNotPaused {\r\n        require(!isBlackListed[_from]);\r\n        if (deprecated) {\r\n            return UpgradedStandardToken(upgradedAddress).transferFromByLegacy(msg.sender, _from, _to, _value);\r\n        } else {\r\n            return super.transferFrom(_from, _to, _value);\r\n        }\r\n    }"
+      },
+      {
+        "head": "modifier onlyOwner",
+        "sha256": "dc81c04e3cb09258cda6445cd7e569034a9b984e3792e2c0682a488b1bf761a5",
+        "text": "modifier onlyOwner() {\r\n        require(msg.sender == owner);\r\n        _;\r\n    }"
+      }
+    ]
+  },
+  "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828": {
+    "contract": "MultiSigWallet",
+    "compiler": "v0.4.16+commit.d7661dd9",
+    "source_sha256": "d32b36c1e49c5aa7cc6c74e87fe7c94b4529a6ece071b22318beb0d1667d8b20",
+    "excerpts": [
+      {
+        "head": "function confirmTransaction",
+        "sha256": "37cdf6272adfc792eb91a7a3abbb99db54334e45c5eddc5e8e03611f84ee3204",
+        "text": "function confirmTransaction(uint transactionId)\r\n        public\r\n        ownerExists(msg.sender)\r\n        transactionExists(transactionId)\r\n        notConfirmed(transactionId, msg.sender)\r\n    {\r\n        confirmations[transactionId][msg.sender] = true;\r\n        Confirmation(msg.sender, transactionId);\r\n        executeTransaction(transactionId);\r\n    }"
+      },
+      {
+        "head": "function executeTransaction",
+        "sha256": "3b42d2e20519c9211c2a9f531c19c01aca7649fbb59fb31cdac04bd49c8f27fb",
+        "text": "function executeTransaction(uint transactionId)\r\n        public\r\n        notExecuted(transactionId)\r\n    {\r\n        if (isConfirmed(transactionId)) {\r\n            Transaction tx = transactions[transactionId];\r\n            tx.executed = true;\r\n            if (tx.destination.call.value(tx.value)(tx.data))\r\n                Execution(transactionId);\r\n            else {\r\n                ExecutionFailure(transactionId);\r\n                tx.executed = false;\r\n            }\r\n        }\r\n    }"
+      },
+      {
+        "head": "function isConfirmed",
+        "sha256": "bf435d362696df6d238067f1b72bbe011b60bfefaf39909c3fc1e0fcfcb8a74a",
+        "text": "function isConfirmed(uint transactionId)\r\n        public\r\n        constant\r\n        returns (bool)\r\n    {\r\n        uint count = 0;\r\n        for (uint i=0; i<owners.length; i++) {\r\n            if (confirmations[transactionId][owners[i]])\r\n                count += 1;\r\n            if (count == required)\r\n                return true;\r\n        }\r\n    }"
+      },
+      {
+        "head": "function submitTransaction",
+        "sha256": "27be33b38b7bdf327420cce8c348b771ce76486cd8f82faa655d7a717d6fa840",
+        "text": "function submitTransaction(address destination, uint value, bytes data)\r\n        public\r\n        returns (uint transactionId)\r\n    {\r\n        transactionId = addTransaction(destination, value, data);\r\n        confirmTransaction(transactionId);\r\n    }"
+      },
+      {
+        "head": "function revokeConfirmation",
+        "sha256": "0072b5783659fdd1771964710712988e0697a00e06d2a1aee0952601865d2f44",
+        "text": "function revokeConfirmation(uint transactionId)\r\n        public\r\n        ownerExists(msg.sender)\r\n        confirmed(transactionId, msg.sender)\r\n        notExecuted(transactionId)\r\n    {\r\n        confirmations[transactionId][msg.sender] = false;\r\n        Revocation(msg.sender, transactionId);\r\n    }"
+      }
+    ]
+  }
+}

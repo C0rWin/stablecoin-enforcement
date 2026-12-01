@@ -1,0 +1,52 @@
+{
+  "_about": "Curated deployment x operation evidence matrix. Statuses are analyst judgments recorded with their evidence pointers; on-chain cells are checked by enforcement.analysis.audit against role_reads.json (pinned to the gate cutoff block). Tiers: A on-chain read archived in JSON; B read retained only in a frozen report; D documentary terms; U unbacked; N no path found within the inspected scope. 'unverified' lists observations archived without counting as positive blocking evidence (dagger).",
+  "operations": ["transfer", "redemption", "withdrawal"],
+  "deployments": {
+    "USDT-ETH": {
+      "transfer": {"tier": "A", "evidence": ["role_reads.json#USDT-ETH", "source_excerpts.json#0xdac17f958d2ee523a2206206994597c13d831ec7", "gate_logs.json#0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828"], "recorded_gate": "3/6"},
+      "redemption": {"tier": "D", "evidence": ["Tether terms of service (redemption conditions)"]},
+      "withdrawal": {"tier": "U"}
+    },
+    "USDT-TRON": {
+      "transfer": {"tier": "B", "evidence": ["frozen report; owner-wallet threshold reconstructed from Tron wallet governance logs (census.json tron.final_threshold)"], "recorded_gate": "2/3"},
+      "redemption": {"tier": "D", "evidence": ["Tether terms of service (redemption conditions)"]},
+      "withdrawal": {"tier": "U"}
+    },
+    "USDC": {
+      "transfer": {"tier": "A", "evidence": ["role_reads.json#USDC"], "recorded_gate": "1/1"},
+      "redemption": {"tier": "D", "evidence": ["Circle USDC terms (redemption conditions)"]},
+      "withdrawal": {"tier": "U"}
+    },
+    "EURC": {
+      "transfer": {"tier": "A", "evidence": ["role_reads.json#EURC"], "recorded_gate": "1/1"},
+      "redemption": {"tier": "D", "evidence": ["Circle EURC terms (redemption conditions)"]},
+      "withdrawal": {"tier": "U"}
+    },
+    "PYUSD": {"transfer": {"tier": "A", "evidence": ["role_reads.json#PYUSD"], "recorded_gate": "1/1"}, "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}},
+    "USDP": {"transfer": {"tier": "A", "evidence": ["role_reads.json#USDP"], "recorded_gate": "1/1"}, "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}},
+    "BUSD": {"transfer": {"tier": "A", "evidence": ["role_reads.json#BUSD"], "recorded_gate": "1/1"}, "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}},
+    "PAXG": {"transfer": {"tier": "A", "evidence": ["role_reads.json#PAXG"], "recorded_gate": "1/1"}, "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}},
+    "TUSD": {"transfer": {"tier": "A", "evidence": ["role_reads.json#TUSD", "gate_logs.json#0x93fde11c8107127a80ce95100df611790e4413c9"], "recorded_gate": "2/3"}, "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}},
+    "FDUSD": {"transfer": {"tier": "A", "evidence": ["role_reads.json#FDUSD", "gate_logs.json#0xfa771871d3d5c85e156d3d379e2ff7699c4d6a66"], "recorded_gate": "4/6"}, "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}},
+    "RLUSD": {"transfer": {"tier": "A", "evidence": ["role_reads.json#RLUSD", "gate_logs.json#0x83f7f1c6a1547afe2841943f428cf6ff28541fa9"], "recorded_gate": "weighted q=2; 22 signers"}, "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}},
+    "USDY": {"transfer": {"tier": "A", "evidence": ["role_reads.json#USDY"], "recorded_gate": "1/2"}, "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}},
+    "GUSD": {
+      "transfer": {"tier": "U", "unverified": ["observed upgrade mechanism (role_reads.json#GUSD erc20Impl) not shown to obstruct a mandatory dependency"]},
+      "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}
+    },
+    "USDe": {
+      "transfer": {"tier": "N", "evidence": ["no blacklist/pause path in the token within the inspected scope; empty standard proxy slots cannot exclude bespoke upgrade mechanisms"]},
+      "redemption": {"tier": "A", "evidence": ["archived minting-contract role observation; cap-modifier body not archived (provenance, not complete enforcement semantics)"]},
+      "withdrawal": {"tier": "U"}
+    },
+    "WBTC": {
+      "transfer": {"tier": "A", "evidence": ["role_reads.json#WBTC (Pausable token; owner controller -> 6/10 multisig)"], "recorded_gate": "6/10"},
+      "redemption": {"tier": "U", "unverified": ["report-asserted redemption gate"]},
+      "withdrawal": {"tier": "U"}
+    },
+    "DAI": {
+      "transfer": {"tier": "N", "evidence": ["no blacklist/pause path in the token within the inspected scope"]},
+      "redemption": {"tier": "U"}, "withdrawal": {"tier": "U"}
+    }
+  }
+}

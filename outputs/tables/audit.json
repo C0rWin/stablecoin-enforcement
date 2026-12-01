@@ -1,0 +1,116 @@
+{
+  "gate_checks": [
+    {
+      "deployment": "USDT-ETH",
+      "recorded": "3/6",
+      "observed": "3/6",
+      "match": true
+    },
+    {
+      "deployment": "USDT-TRON",
+      "recorded": "2/3",
+      "observed": "2/3",
+      "match": true
+    },
+    {
+      "deployment": "USDC",
+      "recorded": "1/1",
+      "observed": "1/1",
+      "match": true
+    },
+    {
+      "deployment": "EURC",
+      "recorded": "1/1",
+      "observed": "1/1",
+      "match": true
+    },
+    {
+      "deployment": "PYUSD",
+      "recorded": "1/1",
+      "observed": "1/1",
+      "match": true
+    },
+    {
+      "deployment": "USDP",
+      "recorded": "1/1",
+      "observed": "1/1",
+      "match": true
+    },
+    {
+      "deployment": "BUSD",
+      "recorded": "1/1",
+      "observed": "1/1",
+      "match": true
+    },
+    {
+      "deployment": "PAXG",
+      "recorded": "1/1",
+      "observed": "1/1",
+      "match": true
+    },
+    {
+      "deployment": "TUSD",
+      "recorded": "2/3",
+      "observed": "2/3",
+      "match": true
+    },
+    {
+      "deployment": "FDUSD",
+      "recorded": "4/6",
+      "observed": "4/6",
+      "match": true
+    },
+    {
+      "deployment": "RLUSD",
+      "recorded": "weighted q=2; 22 signers",
+      "observed": "weighted q=2; 22 signers",
+      "match": true
+    },
+    {
+      "deployment": "USDY",
+      "recorded": "1/2",
+      "observed": "1/2",
+      "match": true
+    },
+    {
+      "deployment": "WBTC",
+      "recorded": "6/10",
+      "observed": "6/10",
+      "match": true
+    }
+  ],
+  "summary": {
+    "deployments": 16,
+    "cells": 48,
+    "positive_evidence_cells": 18,
+    "unbacked_cells": 28,
+    "negative_searches": 2,
+    "transfer_supported_paths": 13,
+    "one_signature_transfer_paths": 7,
+    "documentary_redemption_cells": 4,
+    "withdrawal_backed_cells": 0,
+    "unverified_observations": [
+      [
+        "GUSD",
+        "transfer"
+      ],
+      [
+        "WBTC",
+        "redemption"
+      ]
+    ]
+  },
+  "workflow": {
+    "usdt_eth_executions": 5338,
+    "usdt_eth_submission_confirmation_records": 22082,
+    "fdusd_safe_threshold": "4/6",
+    "fdusd_safe_executions": 2175,
+    "pre_execution_event_types_monitored": 7,
+    "gates_without_pre_execution_events": [
+      "FDUSD",
+      "RLUSD",
+      "TUSD",
+      "USDY"
+    ]
+  }
+}

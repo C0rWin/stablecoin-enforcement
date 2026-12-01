@@ -1,0 +1,1663 @@
+{
+ "_about": "Expected values keyed to output paths (dotted keys into outputs/tables/<file>). 'decimals' is the printed precision; a match means equal after rounding to it.",
+ "targets": [
+  {
+   "id": "IV.B-1",
+   "where": "Sec. IV.B",
+   "claim": "Ethereum proposals",
+   "file": "census.json",
+   "path": "eth.proposals",
+   "value": 5693,
+   "decimals": 0
+  },
+  {
+   "id": "IV.B-2",
+   "where": "Sec. IV.B",
+   "claim": "Tron proposals",
+   "file": "census.json",
+   "path": "tron.proposals",
+   "value": 10756,
+   "decimals": 0
+  },
+  {
+   "id": "IV.B-3",
+   "where": "Sec. IV.B / Abstract",
+   "claim": "Ethereum blacklisting events",
+   "file": "census.json",
+   "path": "eth.freeze_events",
+   "value": 3109,
+   "decimals": 0
+  },
+  {
+   "id": "IV.B-4",
+   "where": "Sec. IV.B / Abstract",
+   "claim": "Ethereum freezes paired with proposals",
+   "file": "census.json",
+   "path": "eth.paired_freezes",
+   "value": 3109,
+   "decimals": 0
+  },
+  {
+   "id": "IV.B-5",
+   "where": "Sec. IV.B",
+   "claim": "Tron blacklisting events",
+   "file": "census.json",
+   "path": "tron.freeze_events",
+   "value": 8302,
+   "decimals": 0
+  },
+  {
+   "id": "IV.B-6",
+   "where": "Sec. IV.B / Abstract",
+   "claim": "Tron freezes paired with proposals",
+   "file": "census.json",
+   "path": "tron.paired_freezes",
+   "value": 8273,
+   "decimals": 0
+  },
+  {
+   "id": "IV.B-7",
+   "where": "Sec. IV.B",
+   "claim": "Median paired-freeze interval, Ethereum (h)",
+   "file": "census.json",
+   "path": "eth.median_paired_window_h",
+   "value": 3.94,
+   "decimals": 2
+  },
+  {
+   "id": "IV.B-8",
+   "where": "Sec. IV.B",
+   "claim": "Median paired-freeze interval, Tron (h)",
+   "file": "census.json",
+   "path": "tron.median_paired_window_h",
+   "value": 1.35,
+   "decimals": 2
+  },
+  {
+   "id": "III.B-1",
+   "where": "Table 1 / Sec. III.B",
+   "claim": "Deployments audited",
+   "file": "audit.json",
+   "path": "summary.deployments",
+   "value": 16,
+   "decimals": 0
+  },
+  {
+   "id": "III.B-2",
+   "where": "Sec. III.B",
+   "claim": "Positive evidence-bearing cells",
+   "file": "audit.json",
+   "path": "summary.positive_evidence_cells",
+   "value": 18,
+   "decimals": 0
+  },
+  {
+   "id": "III.B-3",
+   "where": "Sec. III.B",
+   "claim": "Unbacked cells",
+   "file": "audit.json",
+   "path": "summary.unbacked_cells",
+   "value": 28,
+   "decimals": 0
+  },
+  {
+   "id": "III.B-4",
+   "where": "Sec. III.B",
+   "claim": "Negative searches",
+   "file": "audit.json",
+   "path": "summary.negative_searches",
+   "value": 2,
+   "decimals": 0
+  },
+  {
+   "id": "III.B-5",
+   "where": "Sec. III.B",
+   "claim": "Transfer cells with supported recorded paths",
+   "file": "audit.json",
+   "path": "summary.transfer_supported_paths",
+   "value": 13,
+   "decimals": 0
+  },
+  {
+   "id": "III.B-6",
+   "where": "Sec. III.B",
+   "claim": "Deployments with a one-signature transfer path",
+   "file": "audit.json",
+   "path": "summary.one_signature_transfer_paths",
+   "value": 7,
+   "decimals": 0
+  },
+  {
+   "id": "III.B-7",
+   "where": "Sec. III.B",
+   "claim": "Redemption cells resting on issuer terms",
+   "file": "audit.json",
+   "path": "summary.documentary_redemption_cells",
+   "value": 4,
+   "decimals": 0
+  },
+  {
+   "id": "III.B-8",
+   "where": "Sec. III.B",
+   "claim": "Verified withdrawal-control cells",
+   "file": "audit.json",
+   "path": "summary.withdrawal_backed_cells",
+   "value": 0,
+   "decimals": 0
+  },
+  {
+   "id": "T1-gates",
+   "where": "Table 1",
+   "claim": "Recorded transfer gates (13 deployments) match pinned reads",
+   "file": "audit.json",
+   "path": "gate_checks[*].match",
+   "value": true,
+   "decimals": 0
+  },
+  {
+   "id": "III.C-1",
+   "where": "Sec. III.C / Fig. 3",
+   "claim": "USDT-ETH owner wallet threshold",
+   "file": "census.json",
+   "path": "eth.final_threshold",
+   "value": "3/6",
+   "decimals": 0
+  },
+  {
+   "id": "III.D-1",
+   "where": "Sec. III.D",
+   "claim": "USDT-ETH owner wallet executions",
+   "file": "audit.json",
+   "path": "workflow.usdt_eth_executions",
+   "value": 5338,
+   "decimals": 0
+  },
+  {
+   "id": "III.D-2",
+   "where": "Sec. III.D",
+   "claim": "USDT-ETH submission/confirmation records",
+   "file": "audit.json",
+   "path": "workflow.usdt_eth_submission_confirmation_records",
+   "value": 22082,
+   "decimals": 0
+  },
+  {
+   "id": "III.D-3",
+   "where": "Sec. III.D",
+   "claim": "FDUSD Safe threshold",
+   "file": "audit.json",
+   "path": "workflow.fdusd_safe_threshold",
+   "value": "4/6",
+   "decimals": 0
+  },
+  {
+   "id": "III.D-4",
+   "where": "Sec. III.D",
+   "claim": "FDUSD Safe executions",
+   "file": "audit.json",
+   "path": "workflow.fdusd_safe_executions",
+   "value": 2175,
+   "decimals": 0
+  },
+  {
+   "id": "III.D-5",
+   "where": "Sec. III.D",
+   "claim": "Monitored pre-execution event types",
+   "file": "audit.json",
+   "path": "workflow.pre_execution_event_types_monitored",
+   "value": 7,
+   "decimals": 0
+  },
+  {
+   "id": "III.D-6",
+   "where": "Sec. III.D",
+   "claim": "Gates with no pre-execution events (FDUSD, RLUSD, TUSD, USDY)",
+   "file": "audit.json",
+   "path": "workflow.gates_without_pre_execution_events",
+   "value": [
+    "FDUSD",
+    "RLUSD",
+    "TUSD",
+    "USDY"
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-USDT",
+   "where": "Table 2",
+   "claim": "USDT events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[0]",
+   "value": [
+    3109,
+    3109,
+    400,
+    0,
+    1
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-USDC",
+   "where": "Table 2",
+   "claim": "USDC events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[1]",
+   "value": [
+    866,
+    866,
+    400,
+    400,
+    1
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-EURC",
+   "where": "Table 2",
+   "claim": "EURC events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[2]",
+   "value": [
+    604,
+    604,
+    400,
+    400,
+    1
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-PYUSD",
+   "where": "Table 2",
+   "claim": "PYUSD events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[3]",
+   "value": [
+    144,
+    45,
+    45,
+    32,
+    51
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-USDP",
+   "where": "Table 2",
+   "claim": "USDP events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[4]",
+   "value": [
+    78,
+    17,
+    17,
+    15,
+    51
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-BUSD",
+   "where": "Table 2",
+   "claim": "BUSD events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[5]",
+   "value": [
+    246,
+    246,
+    246,
+    28,
+    1
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-TUSD",
+   "where": "Table 2",
+   "claim": "TUSD events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[6]",
+   "value": [
+    6,
+    6,
+    6,
+    0,
+    1
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-RLUSD",
+   "where": "Table 2 / Sec. III.D",
+   "claim": "RLUSD events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[7]",
+   "value": [
+    213,
+    23,
+    23,
+    0,
+    151
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T2-PAXG",
+   "where": "Table 2",
+   "claim": "PAXG events / txs / checked / direct / max",
+   "file": "batching.json",
+   "path": "rows[8]",
+   "value": [
+    7,
+    7,
+    7,
+    7,
+    1
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "III.D-7",
+   "where": "Sec. III.D",
+   "claim": "FDUSD observed freezes",
+   "file": "batching.json",
+   "path": "rows[9].events",
+   "value": 0,
+   "decimals": 0
+  },
+  {
+   "id": "T3-5N",
+   "where": "Table 3",
+   "claim": "5 owners: N",
+   "file": "census.json",
+   "path": "benchmark.rows[0].N",
+   "value": 502,
+   "decimals": 0
+  },
+  {
+   "id": "T3-5G1",
+   "where": "Table 3",
+   "claim": "5 owners: median G1 (s)",
+   "file": "census.json",
+   "path": "benchmark.rows[0].G1_median_s",
+   "value": 51166,
+   "decimals": 0
+  },
+  {
+   "id": "T3-5G2",
+   "where": "Table 3",
+   "claim": "5 owners: median G2 (s)",
+   "file": "census.json",
+   "path": "benchmark.rows[0].G2_median_s",
+   "value": 741,
+   "decimals": 0
+  },
+  {
+   "id": "T3-5R",
+   "where": "Table 3",
+   "claim": "5 owners: ratio",
+   "file": "census.json",
+   "path": "benchmark.rows[0].ratio",
+   "value": 0.0145,
+   "decimals": 4
+  },
+  {
+   "id": "T3-5null",
+   "where": "Table 3",
+   "claim": "5 owners: null ratio",
+   "file": "census.json",
+   "path": "benchmark.rows[0].null_ratio",
+   "value": 1.333,
+   "decimals": 3
+  },
+  {
+   "id": "T3-6N",
+   "where": "Table 3",
+   "claim": "6 owners: N",
+   "file": "census.json",
+   "path": "benchmark.rows[1].N",
+   "value": 2602,
+   "decimals": 0
+  },
+  {
+   "id": "T3-6G1",
+   "where": "Table 3",
+   "claim": "6 owners: median G1 (s)",
+   "file": "census.json",
+   "path": "benchmark.rows[1].G1_median_s",
+   "value": 12618,
+   "decimals": 0
+  },
+  {
+   "id": "T3-6G2",
+   "where": "Table 3",
+   "claim": "6 owners: median G2 (s)",
+   "file": "census.json",
+   "path": "benchmark.rows[1].G2_median_s",
+   "value": 144,
+   "decimals": 0
+  },
+  {
+   "id": "T3-6R",
+   "where": "Table 3",
+   "claim": "6 owners: ratio",
+   "file": "census.json",
+   "path": "benchmark.rows[1].ratio",
+   "value": 0.0114,
+   "decimals": 4
+  },
+  {
+   "id": "T3-6null",
+   "where": "Table 3",
+   "claim": "6 owners: null ratio",
+   "file": "census.json",
+   "path": "benchmark.rows[1].null_ratio",
+   "value": 1.25,
+   "decimals": 3
+  },
+  {
+   "id": "V.A-1",
+   "where": "Sec. V.A",
+   "claim": "Five-owner second-stage entrants",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.5.entrants",
+   "value": 1205,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-2",
+   "where": "Sec. V.A",
+   "claim": "Five-owner entrants censored before quorum",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.5.censored_before_quorum",
+   "value": 6,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-3",
+   "where": "Sec. V.A",
+   "claim": "Six-owner second-stage entrants",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.6.entrants",
+   "value": 4117,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-4",
+   "where": "Sec. V.A",
+   "claim": "Six-owner entrants censored before quorum",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.6.censored_before_quorum",
+   "value": 6,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-5",
+   "where": "Sec. V.A",
+   "claim": "Five-owner entrants never reaching quorum by snapshot",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.5.never_quorum_by_snapshot",
+   "value": 2,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-6",
+   "where": "Sec. V.A",
+   "claim": "Six-owner entrants never reaching quorum by snapshot",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.6.never_quorum_by_snapshot",
+   "value": 5,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-7",
+   "where": "Sec. V.A",
+   "claim": "Five-owner second gap: completed-only median (s)",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.5.completed_only_median_s",
+   "value": 599,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-8",
+   "where": "Sec. V.A",
+   "claim": "Five-owner second gap: KM median (s)",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.5.km_median_s",
+   "value": 601,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-9",
+   "where": "Sec. V.A",
+   "claim": "Six-owner second gap: completed-only median (s)",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.6.completed_only_median_s",
+   "value": 156,
+   "decimals": 0
+  },
+  {
+   "id": "V.A-10",
+   "where": "Sec. V.A",
+   "claim": "Six-owner second gap: KM median (s)",
+   "file": "census.json",
+   "path": "second_stage_diagnostic.6.km_median_s",
+   "value": 156,
+   "decimals": 0
+  },
+  {
+   "id": "T4-ETH-split",
+   "where": "Table 4",
+   "claim": "Ethereum split date",
+   "file": "forecast.json",
+   "path": "eth.initial.split_date",
+   "value": "2025-05-27",
+   "decimals": 0
+  },
+  {
+   "id": "T4-ETH-train",
+   "where": "Table 4",
+   "claim": "Ethereum training proposals",
+   "file": "forecast.json",
+   "path": "eth.initial.training",
+   "value": 1260,
+   "decimals": 0
+  },
+  {
+   "id": "T4-ETH-test",
+   "where": "Table 4 / Sec. V.B",
+   "claim": "Ethereum held-out proposals",
+   "file": "forecast.json",
+   "path": "eth.initial.held_out",
+   "value": 1424,
+   "decimals": 0
+  },
+  {
+   "id": "T4-ETH-wf",
+   "where": "Table 4",
+   "claim": "Ethereum held-out workflow-change censoring",
+   "file": "forecast.json",
+   "path": "eth.initial.held_out_censoring.workflow",
+   "value": 7,
+   "decimals": 0
+  },
+  {
+   "id": "T4-ETH-hz",
+   "where": "Table 4",
+   "claim": "Ethereum held-out horizon censoring",
+   "file": "forecast.json",
+   "path": "eth.initial.held_out_censoring.horizon",
+   "value": 32,
+   "decimals": 0
+  },
+  {
+   "id": "T4-ETH-sn",
+   "where": "Table 4",
+   "claim": "Ethereum held-out snapshot censoring",
+   "file": "forecast.json",
+   "path": "eth.initial.held_out_censoring.snapshot",
+   "value": 3,
+   "decimals": 0
+  },
+  {
+   "id": "T4-TRON-split",
+   "where": "Table 4",
+   "claim": "Tron split date",
+   "file": "forecast.json",
+   "path": "tron.initial.split_date",
+   "value": "2026-04-02",
+   "decimals": 0
+  },
+  {
+   "id": "T4-TRON-train",
+   "where": "Table 4",
+   "claim": "Tron training proposals",
+   "file": "forecast.json",
+   "path": "tron.initial.training",
+   "value": 4932,
+   "decimals": 0
+  },
+  {
+   "id": "T4-TRON-test",
+   "where": "Table 4",
+   "claim": "Tron held-out proposals",
+   "file": "forecast.json",
+   "path": "tron.initial.held_out",
+   "value": 2691,
+   "decimals": 0
+  },
+  {
+   "id": "T4-TRON-wf",
+   "where": "Table 4",
+   "claim": "Tron held-out workflow-change censoring",
+   "file": "forecast.json",
+   "path": "tron.initial.held_out_censoring.workflow",
+   "value": 0,
+   "decimals": 0
+  },
+  {
+   "id": "T4-TRON-hz",
+   "where": "Table 4",
+   "claim": "Tron held-out horizon censoring",
+   "file": "forecast.json",
+   "path": "tron.initial.held_out_censoring.horizon",
+   "value": 32,
+   "decimals": 0
+  },
+  {
+   "id": "T4-TRON-sn",
+   "where": "Table 4",
+   "claim": "Tron held-out snapshot censoring",
+   "file": "forecast.json",
+   "path": "tron.initial.held_out_censoring.snapshot",
+   "value": 3,
+   "decimals": 0
+  },
+  {
+   "id": "T4-ETH-B0",
+   "where": "Table 4",
+   "claim": "ETH B0 log score",
+   "file": "forecast.json",
+   "path": "eth.initial.models.B0.log_score",
+   "value": -11.393,
+   "decimals": 3
+  },
+  {
+   "id": "T4-ETH-B0h",
+   "where": "Table 4",
+   "claim": "ETH B0 1h (%)",
+   "file": "forecast.json",
+   "path": "eth.initial.models.B0.pred_1h_pct",
+   "value": 19.4,
+   "decimals": 1
+  },
+  {
+   "id": "T4-ETH-Q1",
+   "where": "Table 4",
+   "claim": "ETH Q1 log score",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q1.log_score",
+   "value": -15.132,
+   "decimals": 3
+  },
+  {
+   "id": "T4-ETH-Q1h",
+   "where": "Table 4",
+   "claim": "ETH Q1 1h (%)",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q1.pred_1h_pct",
+   "value": 0.1,
+   "decimals": 1
+  },
+  {
+   "id": "T4-ETH-Q2",
+   "where": "Table 4",
+   "claim": "ETH Q2 log score",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q2.log_score",
+   "value": -15.091,
+   "decimals": 3,
+   "note": "per-signer partition differs slightly"
+  },
+  {
+   "id": "T4-ETH-Q2h",
+   "where": "Table 4",
+   "claim": "ETH Q2 1h (%)",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q2.pred_1h_pct",
+   "value": 0.1,
+   "decimals": 1
+  },
+  {
+   "id": "T4-ETH-Q3",
+   "where": "Table 4",
+   "claim": "ETH Q3 log score",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q3.log_score",
+   "value": -14.565,
+   "decimals": 3,
+   "note": "calendar terms: 24 hours x weekday/weekend",
+   "known_gap": true
+  },
+  {
+   "id": "T4-ETH-Q3h",
+   "where": "Table 4",
+   "claim": "ETH Q3 1h (%)",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q3.pred_1h_pct",
+   "value": 0.4,
+   "decimals": 1,
+   "note": "see T4-ETH-Q3"
+  },
+  {
+   "id": "T4-ETH-Q4",
+   "where": "Table 4",
+   "claim": "ETH Q4 log score",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q4.log_score",
+   "value": -11.647,
+   "decimals": 3,
+   "note": "flat likelihood ridge in the Q4 frailty fit"
+  },
+  {
+   "id": "T4-ETH-Q4h",
+   "where": "Table 4",
+   "claim": "ETH Q4 1h (%)",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q4.pred_1h_pct",
+   "value": 12.7,
+   "decimals": 1
+  },
+  {
+   "id": "T4-ETH-Q5",
+   "where": "Table 4",
+   "claim": "ETH Q5 log score",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q5.log_score",
+   "value": -14.203,
+   "decimals": 3,
+   "note": "rounding"
+  },
+  {
+   "id": "T4-ETH-Q5h",
+   "where": "Table 4",
+   "claim": "ETH Q5 1h (%)",
+   "file": "forecast.json",
+   "path": "eth.initial.models.Q5.pred_1h_pct",
+   "value": 0.3,
+   "decimals": 1
+  },
+  {
+   "id": "T4-ETH-obs",
+   "where": "Table 4",
+   "claim": "ETH observed 1h completion (KM, %)",
+   "file": "forecast.json",
+   "path": "eth.initial.observed_1h_pct",
+   "value": 36.0,
+   "decimals": 1
+  },
+  {
+   "id": "T4-TRON-B0",
+   "where": "Table 4",
+   "claim": "Tron B0 log score",
+   "file": "forecast.json",
+   "path": "tron.initial.models.B0.log_score",
+   "value": -9.661,
+   "decimals": 3
+  },
+  {
+   "id": "T4-TRON-B0h",
+   "where": "Table 4",
+   "claim": "Tron B0 1h (%)",
+   "file": "forecast.json",
+   "path": "tron.initial.models.B0.pred_1h_pct",
+   "value": 42.2,
+   "decimals": 1
+  },
+  {
+   "id": "T4-TRON-Q1",
+   "where": "Table 4",
+   "claim": "Tron Q1 log score",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q1.log_score",
+   "value": -11.643,
+   "decimals": 3
+  },
+  {
+   "id": "T4-TRON-Q1h",
+   "where": "Table 4",
+   "claim": "Tron Q1 1h (%)",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q1.pred_1h_pct",
+   "value": 4.8,
+   "decimals": 1
+  },
+  {
+   "id": "T4-TRON-Q2",
+   "where": "Table 4",
+   "claim": "Tron Q2 log score",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q2.log_score",
+   "value": -11.601,
+   "decimals": 3,
+   "note": "see T4-ETH-Q2"
+  },
+  {
+   "id": "T4-TRON-Q2h",
+   "where": "Table 4",
+   "claim": "Tron Q2 1h (%)",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q2.pred_1h_pct",
+   "value": 4.8,
+   "decimals": 1
+  },
+  {
+   "id": "T4-TRON-Q3",
+   "where": "Table 4",
+   "claim": "Tron Q3 log score",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q3.log_score",
+   "value": -11.371,
+   "decimals": 3,
+   "note": "see T4-ETH-Q3"
+  },
+  {
+   "id": "T4-TRON-Q3h",
+   "where": "Table 4",
+   "claim": "Tron Q3 1h (%)",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q3.pred_1h_pct",
+   "value": 7.2,
+   "decimals": 1,
+   "note": "see T4-ETH-Q3",
+   "known_gap": true
+  },
+  {
+   "id": "T4-TRON-Q4",
+   "where": "Table 4",
+   "claim": "Tron Q4 log score",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q4.log_score",
+   "value": -9.783,
+   "decimals": 3,
+   "note": "flat likelihood ridge in the Q4 frailty fit"
+  },
+  {
+   "id": "T4-TRON-Q4h",
+   "where": "Table 4",
+   "claim": "Tron Q4 1h (%)",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q4.pred_1h_pct",
+   "value": 45.2,
+   "decimals": 1,
+   "note": "flat likelihood ridge in the Q4 frailty fit"
+  },
+  {
+   "id": "T4-TRON-Q5",
+   "where": "Table 4",
+   "claim": "Tron Q5 log score",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q5.log_score",
+   "value": -11.643,
+   "decimals": 3
+  },
+  {
+   "id": "T4-TRON-Q5h",
+   "where": "Table 4",
+   "claim": "Tron Q5 1h (%)",
+   "file": "forecast.json",
+   "path": "tron.initial.models.Q5.pred_1h_pct",
+   "value": 4.8,
+   "decimals": 1
+  },
+  {
+   "id": "T4-TRON-obs",
+   "where": "Table 4",
+   "claim": "Tron observed 1h completion (KM, %)",
+   "file": "forecast.json",
+   "path": "tron.initial.observed_1h_pct",
+   "value": 53.8,
+   "decimals": 1
+  },
+  {
+   "id": "V.B-1",
+   "where": "Sec. V.B",
+   "claim": "ETH held-out proposals completing at the submission timestamp",
+   "file": "forecast.json",
+   "path": "eth.initial.zero_time_completions",
+   "value": 123,
+   "decimals": 0
+  },
+  {
+   "id": "V.B-2",
+   "where": "Sec. V.B",
+   "claim": "Share of B0's initial advantage from those proposals",
+   "file": "forecast.json",
+   "path": "eth.initial.zero_time_share_of_B0_advantage",
+   "value": 0.637,
+   "decimals": 3,
+   "note": "follows the Q4 total",
+   "known_gap": true
+  },
+  {
+   "id": "T5-ETH-1",
+   "where": "Table 5",
+   "claim": "ETH initial density procedures",
+   "file": "forecast.json",
+   "path": "eth.initial.b0_minus_q4.initial_density",
+   "value": 0.2535,
+   "decimals": 4,
+   "note": "flat likelihood ridge in the Q4 frailty fit",
+   "known_gap": true
+  },
+  {
+   "id": "T5-ETH-2",
+   "where": "Table 5",
+   "claim": "ETH direct target, density",
+   "file": "forecast.json",
+   "path": "eth.initial.b0_minus_q4.direct_density",
+   "value": -0.0003,
+   "decimals": 4,
+   "note": "multimodal Q4 refit",
+   "known_gap": true
+  },
+  {
+   "id": "T5-ETH-3",
+   "where": "Table 5",
+   "claim": "ETH direct target, nominal interval",
+   "file": "forecast.json",
+   "path": "eth.initial.b0_minus_q4.direct_nominal_interval",
+   "value": 0.0715,
+   "decimals": 4,
+   "note": "see T5-ETH-2",
+   "known_gap": true
+  },
+  {
+   "id": "T5-ETH-4",
+   "where": "Table 5 / Sec. V.C / Abstract",
+   "claim": "ETH rolling interval target (pooled)",
+   "file": "forecast.json",
+   "path": "eth.rolling.pooled.diff",
+   "value": -0.0883,
+   "decimals": 4
+  },
+  {
+   "id": "T5-TRON-1",
+   "where": "Table 5",
+   "claim": "Tron initial density procedures",
+   "file": "forecast.json",
+   "path": "tron.initial.b0_minus_q4.initial_density",
+   "value": 0.1226,
+   "decimals": 4,
+   "note": "flat likelihood ridge in the Q4 frailty fit",
+   "known_gap": true
+  },
+  {
+   "id": "T5-TRON-2",
+   "where": "Table 5",
+   "claim": "Tron direct target, density",
+   "file": "forecast.json",
+   "path": "tron.initial.b0_minus_q4.direct_density",
+   "value": 0.0621,
+   "decimals": 4,
+   "note": "see T5-ETH-2"
+  },
+  {
+   "id": "T5-TRON-3",
+   "where": "Table 5",
+   "claim": "Tron direct target, nominal interval",
+   "file": "forecast.json",
+   "path": "tron.initial.b0_minus_q4.direct_nominal_interval",
+   "value": 0.0598,
+   "decimals": 4,
+   "note": "see T5-ETH-2"
+  },
+  {
+   "id": "T5-TRON-4",
+   "where": "Table 5 / Sec. V.C",
+   "claim": "Tron rolling interval target (pooled)",
+   "file": "forecast.json",
+   "path": "tron.rolling.pooled.diff",
+   "value": 0.0702,
+   "decimals": 4,
+   "note": "a Q4 signer rate sits at its bound in three periods",
+   "known_gap": true
+  },
+  {
+   "id": "V.C-1",
+   "where": "Sec. V.C",
+   "claim": "ETH rolling proposals",
+   "file": "forecast.json",
+   "path": "eth.rolling.pooled.N",
+   "value": 1059,
+   "decimals": 0
+  },
+  {
+   "id": "V.C-2",
+   "where": "Sec. V.C",
+   "claim": "Tron rolling proposals",
+   "file": "forecast.json",
+   "path": "tron.rolling.pooled.N",
+   "value": 4982,
+   "decimals": 0
+  },
+  {
+   "id": "V.C-3",
+   "where": "Sec. V.C",
+   "claim": "ETH pooled 28-day block interval",
+   "file": "forecast.json",
+   "path": "eth.rolling.pooled.ci95.block28",
+   "value": [
+    -0.1392,
+    -0.0341
+   ],
+   "decimals": 4,
+   "stochastic": true,
+   "note": "seeded bootstrap"
+  },
+  {
+   "id": "V.C-4",
+   "where": "Sec. V.C",
+   "claim": "Tron pooled 28-day block interval",
+   "file": "forecast.json",
+   "path": "tron.rolling.pooled.ci95.block28",
+   "value": [
+    -0.0379,
+    0.2063
+   ],
+   "decimals": 4,
+   "stochastic": true,
+   "note": "see V.C-3"
+  },
+  {
+   "id": "V.C-5",
+   "where": "Sec. V.C",
+   "claim": "Ethereum interval fits with boundary rates",
+   "file": "forecast.json",
+   "path": "eth.rolling.pooled.boundary_fits",
+   "value": 3,
+   "decimals": 0
+  },
+  {
+   "id": "F5-ETH",
+   "where": "Figure 5",
+   "claim": "ETH rolling period starts",
+   "file": "forecast.json",
+   "path": "eth.rolling.periods[*].start",
+   "value": [
+    "2025-08-15",
+    "2025-11-13",
+    "2026-02-11",
+    "2026-05-12"
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "F5-TRON",
+   "where": "Figure 5",
+   "claim": "Tron rolling period starts",
+   "file": "forecast.json",
+   "path": "tron.rolling.periods[*].start",
+   "value": [
+    "2025-08-14",
+    "2025-11-12",
+    "2026-02-10",
+    "2026-05-11"
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "F5-ETH-sign",
+   "where": "Sec. V.C / Fig. 5",
+   "claim": "Q4 leads all four Ethereum periods (diff < 0)",
+   "file": "forecast.json",
+   "path": "eth.rolling.periods[*].diff<0",
+   "value": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "F5-TRON-sign",
+   "where": "Sec. V.C / Fig. 5",
+   "claim": "Tron splits two periods each",
+   "file": "forecast.json",
+   "path": "tron.rolling.periods[*].diff<0",
+   "value": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T6-ETH-1h",
+   "where": "Table 6",
+   "claim": "ETH 1h: N, observed, B0, Q4, earlier censors, at risk",
+   "file": "forecast.json",
+   "path": "eth.calibration[0]",
+   "value": [
+    1059,
+    36.9,
+    29.8,
+    26.3,
+    3,
+    666
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "T6-ETH-24h",
+   "where": "Table 6",
+   "claim": "ETH 24h: N, observed, B0, Q4, earlier censors, at risk",
+   "file": "forecast.json",
+   "path": "eth.calibration[1]",
+   "value": [
+    1059,
+    88.5,
+    79.0,
+    82.0,
+    5,
+    120
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "T6-TRON-1h",
+   "where": "Table 6",
+   "claim": "Tron 1h: N, observed, B0, Q4, earlier censors, at risk",
+   "file": "forecast.json",
+   "path": "tron.calibration[0]",
+   "value": [
+    4982,
+    54.4,
+    36.2,
+    36.6,
+    0,
+    2271
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "T6-TRON-24h",
+   "where": "Table 6",
+   "claim": "Tron 24h: N, observed, B0, Q4, earlier censors, at risk",
+   "file": "forecast.json",
+   "path": "tron.calibration[1]",
+   "value": [
+    4982,
+    96.8,
+    84.5,
+    86.2,
+    2,
+    158
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "V.D-1",
+   "where": "Sec. V.D",
+   "claim": "Q4 overpredicts ETH 24h completion in period 1, underpredicts thereafter",
+   "file": "forecast.json",
+   "path": "eth.calibration[1].by_period[*].Q4>obs",
+   "value": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "decimals": 0
+  },
+  {
+   "id": "T7-orig",
+   "where": "Table 7",
+   "claim": "Original covered: freezes / movers / million USDT",
+   "file": "outflow.json",
+   "path": "export_split.original_covered",
+   "value": [
+    2546,
+    99,
+    50.78
+   ],
+   "decimals": 2
+  },
+  {
+   "id": "T7-rec",
+   "where": "Table 7",
+   "claim": "Recovered: freezes / movers / million USDT",
+   "file": "outflow.json",
+   "path": "export_split.recovered",
+   "value": [
+    563,
+    16,
+    37.76
+   ],
+   "decimals": 2,
+   "note": "complete logs find 3 more movers (+0.11M USDT)",
+   "known_gap": true
+  },
+  {
+   "id": "VI.A-1",
+   "where": "Sec. VI.A",
+   "claim": "Distinct omitted addresses recovered",
+   "file": "outflow.json",
+   "path": "export_split.recovered.distinct_addresses",
+   "value": 560,
+   "decimals": 0
+  },
+  {
+   "id": "T7-comb-n",
+   "where": "Table 7 / Sec. VI.A",
+   "claim": "Combined observed movers",
+   "file": "outflow.json",
+   "path": "export_split.combined.movers",
+   "value": 115,
+   "decimals": 0,
+   "note": "complete logs find 3 more movers (+0.11M USDT)"
+  },
+  {
+   "id": "T7-comb-pct",
+   "where": "Sec. VI.A",
+   "claim": "Combined mover share (%)",
+   "file": "outflow.json",
+   "path": "export_split.combined.mover_pct",
+   "value": 3.699,
+   "decimals": 3,
+   "note": "complete logs find 3 more movers (+0.11M USDT)",
+   "known_gap": true
+  },
+  {
+   "id": "T7-comb-usd",
+   "where": "Table 7 / Sec. VI.A",
+   "claim": "Combined million USDT",
+   "file": "outflow.json",
+   "path": "export_split.combined.million_usdt",
+   "value": 88.55,
+   "decimals": 2,
+   "note": "complete logs find 3 more movers (+0.11M USDT)"
+  },
+  {
+   "id": "VI.A-2",
+   "where": "Sec. VI.A",
+   "claim": "Capped original histories",
+   "file": "outflow.json",
+   "path": "export_split.capped_histories",
+   "value": 40,
+   "decimals": 0,
+   "note": "capped: 1,000-row export ending before the window, no mover",
+   "known_gap": true
+  },
+  {
+   "id": "VI.A-3",
+   "where": "Sec. VI.A",
+   "claim": "Count-based upper endpoint (%)",
+   "file": "outflow.json",
+   "path": "export_split.count_upper_endpoint_pct",
+   "value": 4.986,
+   "decimals": 3,
+   "note": "follows VI.A-2",
+   "known_gap": true
+  },
+  {
+   "id": "T8-cp-sets",
+   "where": "Table 8",
+   "claim": "Counterparty: original matched sets",
+   "file": "placebo.json",
+   "path": "counterparty.original_sets",
+   "value": 5737,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-nyf-sets",
+   "where": "Table 8",
+   "claim": "Not-yet-frozen: original matched sets",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.original_sets",
+   "value": 7091,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-cp-ret",
+   "where": "Table 8",
+   "claim": "Counterparty: retained complete sets",
+   "file": "placebo.json",
+   "path": "counterparty.retained_sets",
+   "value": 886,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-nyf-ret",
+   "where": "Table 8",
+   "claim": "Not-yet-frozen: retained complete sets",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.retained_sets",
+   "value": 1291,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-cp-rows",
+   "where": "Table 8",
+   "claim": "Counterparty: retained rows",
+   "file": "placebo.json",
+   "path": "counterparty.retained_rows",
+   "value": 3762,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-nyf-rows",
+   "where": "Table 8",
+   "claim": "Not-yet-frozen: retained rows",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.retained_rows",
+   "value": 5168,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-cp-ev",
+   "where": "Table 8",
+   "claim": "Counterparty: first-transfer event rows",
+   "file": "placebo.json",
+   "path": "counterparty.event_rows",
+   "value": 22,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-nyf-ev",
+   "where": "Table 8",
+   "claim": "Not-yet-frozen: first-transfer event rows",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.event_rows",
+   "value": 90,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-cp-dist",
+   "where": "Table 8",
+   "claim": "Counterparty: distinct address-time events",
+   "file": "placebo.json",
+   "path": "counterparty.distinct_events",
+   "value": 22,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-nyf-dist",
+   "where": "Table 8",
+   "claim": "Not-yet-frozen: distinct address-time events",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.distinct_events",
+   "value": 86,
+   "decimals": 0,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-cp-T0",
+   "where": "Table 8",
+   "claim": "Counterparty: observed trend T0",
+   "file": "placebo.json",
+   "path": "counterparty.T0",
+   "value": 1.377,
+   "decimals": 3,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-nyf-T0",
+   "where": "Table 8",
+   "claim": "Not-yet-frozen: observed trend T0",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.T0",
+   "value": 0.586,
+   "decimals": 3,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-cp-mean",
+   "where": "Table 8",
+   "claim": "Counterparty: placebo mean",
+   "file": "placebo.json",
+   "path": "counterparty.placebo_mean",
+   "value": 0.264,
+   "decimals": 3,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-nyf-mean",
+   "where": "Table 8",
+   "claim": "Not-yet-frozen: placebo mean",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.placebo_mean",
+   "value": 0.641,
+   "decimals": 3,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-cp-r",
+   "where": "Table 8",
+   "claim": "Counterparty: reference-tail fraction r",
+   "file": "placebo.json",
+   "path": "counterparty.r",
+   "value": 0.472,
+   "decimals": 3,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-nyf-r",
+   "where": "Table 8",
+   "claim": "Not-yet-frozen: reference-tail fraction r",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.r",
+   "value": 0.868,
+   "decimals": 3,
+   "note": "matching choices: see analysis/placebo.py",
+   "design_dependent": true
+  },
+  {
+   "id": "T8-cp-unusual",
+   "where": "Sec. VI.B",
+   "claim": "Counterparty: observed contrast not unusual vs. reference dates (r > 0.10)",
+   "file": "placebo.json",
+   "path": "counterparty.unusual",
+   "value": false,
+   "decimals": 0,
+   "note": "unusual means r <= 0.10"
+  },
+  {
+   "id": "T8-nyf-unusual",
+   "where": "Sec. VI.B",
+   "claim": "Not-yet-frozen: observed contrast not unusual vs. reference dates (r > 0.10)",
+   "file": "placebo.json",
+   "path": "not_yet_frozen.unusual",
+   "value": false,
+   "decimals": 0,
+   "note": "unusual means r <= 0.10"
+  },
+  {
+   "id": "T9-ETH-n",
+   "where": "Table 9",
+   "claim": "ETH first-freeze addresses",
+   "file": "lifecycle.json",
+   "path": "eth.first_freeze_addresses",
+   "value": 3099,
+   "decimals": 0
+  },
+  {
+   "id": "T9-ETH-rel",
+   "where": "Table 9",
+   "claim": "ETH first release",
+   "file": "lifecycle.json",
+   "path": "eth.first_release",
+   "value": 335,
+   "decimals": 0
+  },
+  {
+   "id": "T9-ETH-des",
+   "where": "Table 9",
+   "claim": "ETH first destruction",
+   "file": "lifecycle.json",
+   "path": "eth.first_destruction",
+   "value": 1179,
+   "decimals": 0
+  },
+  {
+   "id": "T9-ETH-cen",
+   "where": "Table 9",
+   "claim": "ETH censored at cutoff",
+   "file": "lifecycle.json",
+   "path": "eth.censored_at_cutoff",
+   "value": 1585,
+   "decimals": 0
+  },
+  {
+   "id": "T9-ETH-cenp",
+   "where": "Abstract",
+   "claim": "ETH addresses with neither outcome (%)",
+   "file": "lifecycle.json",
+   "path": "eth.censored_pct",
+   "value": 51.1,
+   "decimals": 1
+  },
+  {
+   "id": "T9-ETH-1yr",
+   "where": "Table 9 / Sec. VII",
+   "claim": "ETH one-year release (%)",
+   "file": "lifecycle.json",
+   "path": "eth.one_year_release_pct",
+   "value": 5.7,
+   "decimals": 1
+  },
+  {
+   "id": "T9-ETH-1yd",
+   "where": "Table 9 / Sec. VII",
+   "claim": "ETH one-year destruction (%)",
+   "file": "lifecycle.json",
+   "path": "eth.one_year_destruction_pct",
+   "value": 34.8,
+   "decimals": 1
+  },
+  {
+   "id": "T9-ETH-risk",
+   "where": "Table 9",
+   "claim": "ETH at risk before one year",
+   "file": "lifecycle.json",
+   "path": "eth.at_risk_before_one_year",
+   "value": 1394,
+   "decimals": 0
+  },
+  {
+   "id": "T9-TRON-n",
+   "where": "Table 9",
+   "claim": "Tron first-freeze addresses",
+   "file": "lifecycle.json",
+   "path": "tron.first_freeze_addresses",
+   "value": 8272,
+   "decimals": 0
+  },
+  {
+   "id": "T9-TRON-rel",
+   "where": "Table 9",
+   "claim": "Tron first release",
+   "file": "lifecycle.json",
+   "path": "tron.first_release",
+   "value": 964,
+   "decimals": 0
+  },
+  {
+   "id": "T9-TRON-des",
+   "where": "Table 9",
+   "claim": "Tron first destruction",
+   "file": "lifecycle.json",
+   "path": "tron.first_destruction",
+   "value": 1129,
+   "decimals": 0
+  },
+  {
+   "id": "T9-TRON-cen",
+   "where": "Table 9",
+   "claim": "Tron censored at cutoff",
+   "file": "lifecycle.json",
+   "path": "tron.censored_at_cutoff",
+   "value": 6179,
+   "decimals": 0
+  },
+  {
+   "id": "T9-TRON-cenp",
+   "where": "Abstract",
+   "claim": "Tron addresses with neither outcome (%)",
+   "file": "lifecycle.json",
+   "path": "tron.censored_pct",
+   "value": 74.7,
+   "decimals": 1
+  },
+  {
+   "id": "T9-TRON-1yr",
+   "where": "Table 9 / Sec. VII",
+   "claim": "Tron one-year release (%)",
+   "file": "lifecycle.json",
+   "path": "tron.one_year_release_pct",
+   "value": 11.8,
+   "decimals": 1
+  },
+  {
+   "id": "T9-TRON-1yd",
+   "where": "Table 9 / Sec. VII",
+   "claim": "Tron one-year destruction (%)",
+   "file": "lifecycle.json",
+   "path": "tron.one_year_destruction_pct",
+   "value": 14.4,
+   "decimals": 1
+  },
+  {
+   "id": "T9-TRON-risk",
+   "where": "Table 9",
+   "claim": "Tron at risk before one year",
+   "file": "lifecycle.json",
+   "path": "tron.at_risk_before_one_year",
+   "value": 3528,
+   "decimals": 0
+  },
+  {
+   "id": "VII-1",
+   "where": "Sec. VII",
+   "claim": "Lifecycle cutoff = max recorded lifecycle timestamp (unix)",
+   "file": "lifecycle.json",
+   "path": "cutoff_ts",
+   "value": 1788904221,
+   "decimals": 0
+  },
+  {
+   "id": "VII-2",
+   "where": "Sec. VII",
+   "claim": "Sequential replay agrees with join-built cohorts (ETH mismatches)",
+   "file": "lifecycle.json",
+   "path": "eth.sequential_replay_mismatches",
+   "value": 0,
+   "decimals": 0
+  },
+  {
+   "id": "VII-3",
+   "where": "Sec. VII",
+   "claim": "Sequential replay agrees with join-built cohorts (Tron mismatches)",
+   "file": "lifecycle.json",
+   "path": "tron.sequential_replay_mismatches",
+   "value": 0,
+   "decimals": 0
+  },
+  {
+   "id": "VIII-1",
+   "where": "Sec. VIII",
+   "claim": "Illustrative delay budget: kappa=1, tau=5 min permits five extra minutes",
+   "file": "conditional.json",
+   "path": "illustration.delay_budget_min",
+   "value": 5.0,
+   "decimals": 1
+  }
+ ]
+}

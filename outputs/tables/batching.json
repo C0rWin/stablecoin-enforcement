@@ -1,0 +1,126 @@
+{
+  "rows": [
+    {
+      "deployment": "USDT",
+      "events": 3109,
+      "transactions": 3109,
+      "checked_txs": 400,
+      "direct_token_calls": 0,
+      "max_events_per_tx": 1,
+      "checked_destinations": {
+        "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828": 400
+      },
+      "legacy_event_count": 0
+    },
+    {
+      "deployment": "USDC",
+      "events": 866,
+      "transactions": 866,
+      "checked_txs": 400,
+      "direct_token_calls": 400,
+      "max_events_per_tx": 1,
+      "checked_destinations": {
+        "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 400
+      },
+      "legacy_event_count": 0
+    },
+    {
+      "deployment": "EURC",
+      "events": 604,
+      "transactions": 604,
+      "checked_txs": 400,
+      "direct_token_calls": 400,
+      "max_events_per_tx": 1,
+      "checked_destinations": {
+        "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c": 400
+      },
+      "legacy_event_count": 0
+    },
+    {
+      "deployment": "PYUSD",
+      "events": 144,
+      "transactions": 45,
+      "checked_txs": 45,
+      "direct_token_calls": 32,
+      "max_events_per_tx": 51,
+      "checked_destinations": {
+        "0x6c3ea9036406852006290770bedfcaba0e23a0e8": 32,
+        "0x0644bd0248d5f89e4f6e845a91d15c23591e5d33": 13
+      },
+      "legacy_event_count": 158
+    },
+    {
+      "deployment": "USDP",
+      "events": 78,
+      "transactions": 17,
+      "checked_txs": 17,
+      "direct_token_calls": 15,
+      "max_events_per_tx": 51,
+      "checked_destinations": {
+        "0x8e870d67f660d95d5be530380d0ec0bd388289e1": 15,
+        "0x0644bd0248d5f89e4f6e845a91d15c23591e5d33": 2
+      },
+      "legacy_event_count": 168
+    },
+    {
+      "deployment": "BUSD",
+      "events": 246,
+      "transactions": 246,
+      "checked_txs": 246,
+      "direct_token_calls": 28,
+      "max_events_per_tx": 1,
+      "checked_destinations": {
+        "0x0644bd0248d5f89e4f6e845a91d15c23591e5d33": 218,
+        "0x4fabb145d64652a948d72533023f6e7a623c7c53": 28
+      },
+      "legacy_event_count": 0
+    },
+    {
+      "deployment": "TUSD",
+      "events": 6,
+      "transactions": 6,
+      "checked_txs": 6,
+      "direct_token_calls": 0,
+      "max_events_per_tx": 1,
+      "checked_destinations": {
+        "0x93fde11c8107127a80ce95100df611790e4413c9": 4,
+        "0x0000000000075efbee23fe2de1bd0b7690883cc9": 2
+      },
+      "legacy_event_count": 0
+    },
+    {
+      "deployment": "RLUSD",
+      "events": 213,
+      "transactions": 23,
+      "checked_txs": 23,
+      "direct_token_calls": 0,
+      "max_events_per_tx": 151,
+      "checked_destinations": {
+        "0x83f7f1c6a1547afe2841943f428cf6ff28541fa9": 23
+      },
+      "legacy_event_count": 0
+    },
+    {
+      "deployment": "PAXG",
+      "events": 7,
+      "transactions": 7,
+      "checked_txs": 7,
+      "direct_token_calls": 7,
+      "max_events_per_tx": 1,
+      "checked_destinations": {
+        "0x45804880de22913dafe09f4980848ece6ecbaf78": 7
+      },
+      "legacy_event_count": 291
+    },
+    {
+      "deployment": "FDUSD",
+      "events": 0,
+      "transactions": 0,
+      "checked_txs": 0,
+      "direct_token_calls": 0,
+      "max_events_per_tx": 0,
+      "checked_destinations": {},
+      "legacy_event_count": 0
+    }
+  ]
+}

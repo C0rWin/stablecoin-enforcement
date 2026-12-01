@@ -1,0 +1,127 @@
+{
+  "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828": {
+    "deployments": [
+      "USDT-ETH"
+    ],
+    "address": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+    "kind": "gnosis",
+    "executions": {
+      "Execution(uint256)": 5338,
+      "ExecutionFailure(uint256)": 75
+    },
+    "pre_execution": {
+      "Submission(uint256)": 5693,
+      "Confirmation(address,uint256)": 16389,
+      "Revocation(address,uint256)": 16,
+      "ApproveHash(bytes32,address)": 0,
+      "SignMsg(bytes32)": 0,
+      "CallScheduled(bytes32,uint256,address,uint256,bytes,bytes32,uint256)": 0,
+      "QueueTransaction(bytes32,address,uint256,string,bytes,uint256)": 0
+    }
+  },
+  "0x93fde11c8107127a80ce95100df611790e4413c9": {
+    "deployments": [
+      "TUSD"
+    ],
+    "address": "0x93fde11c8107127a80ce95100df611790e4413c9",
+    "kind": "safe",
+    "executions": {
+      "ExecutionSuccess(bytes32,uint256)": 42,
+      "ExecutionFailure(bytes32,uint256)": 1,
+      "ExecutionSuccess(bytes32)": 0,
+      "ExecutionFailure(bytes32)": 0
+    },
+    "pre_execution": {
+      "Submission(uint256)": 0,
+      "Confirmation(address,uint256)": 0,
+      "Revocation(address,uint256)": 0,
+      "ApproveHash(bytes32,address)": 0,
+      "SignMsg(bytes32)": 0,
+      "CallScheduled(bytes32,uint256,address,uint256,bytes,bytes32,uint256)": 0,
+      "QueueTransaction(bytes32,address,uint256,string,bytes,uint256)": 0
+    }
+  },
+  "0xfa771871d3d5c85e156d3d379e2ff7699c4d6a66": {
+    "deployments": [
+      "FDUSD"
+    ],
+    "address": "0xfa771871d3d5c85e156d3d379e2ff7699c4d6a66",
+    "kind": "safe",
+    "executions": {
+      "ExecutionSuccess(bytes32,uint256)": 2175,
+      "ExecutionFailure(bytes32,uint256)": 0,
+      "ExecutionSuccess(bytes32)": 0,
+      "ExecutionFailure(bytes32)": 0
+    },
+    "pre_execution": {
+      "Submission(uint256)": 0,
+      "Confirmation(address,uint256)": 0,
+      "Revocation(address,uint256)": 0,
+      "ApproveHash(bytes32,address)": 0,
+      "SignMsg(bytes32)": 0,
+      "CallScheduled(bytes32,uint256,address,uint256,bytes,bytes32,uint256)": 0,
+      "QueueTransaction(bytes32,address,uint256,string,bytes,uint256)": 0
+    }
+  },
+  "0x83f7f1c6a1547afe2841943f428cf6ff28541fa9": {
+    "deployments": [
+      "RLUSD"
+    ],
+    "address": "0x83f7f1c6a1547afe2841943f428cf6ff28541fa9",
+    "kind": "multisign",
+    "executions": {
+      "DestinationCalled(address,bytes,uint256)": 61
+    },
+    "pre_execution": {
+      "Submission(uint256)": 0,
+      "Confirmation(address,uint256)": 0,
+      "Revocation(address,uint256)": 0,
+      "ApproveHash(bytes32,address)": 0,
+      "SignMsg(bytes32)": 0,
+      "CallScheduled(bytes32,uint256,address,uint256,bytes,bytes32,uint256)": 0,
+      "QueueTransaction(bytes32,address,uint256,string,bytes,uint256)": 0
+    }
+  },
+  "0x99ca4f54f6bb1c36c662e7c404f517d150fd1173": {
+    "deployments": [
+      "USDY"
+    ],
+    "address": "0x99ca4f54f6bb1c36c662e7c404f517d150fd1173",
+    "kind": "safe",
+    "executions": {
+      "ExecutionSuccess(bytes32,uint256)": 8,
+      "ExecutionFailure(bytes32,uint256)": 0,
+      "ExecutionSuccess(bytes32)": 0,
+      "ExecutionFailure(bytes32)": 0
+    },
+    "pre_execution": {
+      "Submission(uint256)": 0,
+      "Confirmation(address,uint256)": 0,
+      "Revocation(address,uint256)": 0,
+      "ApproveHash(bytes32,address)": 0,
+      "SignMsg(bytes32)": 0,
+      "CallScheduled(bytes32,uint256,address,uint256,bytes,bytes32,uint256)": 0,
+      "QueueTransaction(bytes32,address,uint256,string,bytes,uint256)": 0
+    }
+  },
+  "0x972eed35781f09987a5c40f761f6a24623c570de": {
+    "deployments": [
+      "WBTC"
+    ],
+    "address": "0x972eed35781f09987a5c40f761f6a24623c570de",
+    "kind": "gnosis",
+    "executions": {
+      "Execution(uint256)": 3,
+      "ExecutionFailure(uint256)": 0
+    },
+    "pre_execution": {
+      "Submission(uint256)": 4,
+      "Confirmation(address,uint256)": 19,
+      "Revocation(address,uint256)": 0,
+      "ApproveHash(bytes32,address)": 0,
+      "SignMsg(bytes32)": 0,
+      "CallScheduled(bytes32,uint256,address,uint256,bytes,bytes32,uint256)": 0,
+      "QueueTransaction(bytes32,address,uint256,string,bytes,uint256)": 0
+    }
+  }
+}

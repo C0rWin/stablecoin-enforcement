@@ -1,0 +1,399 @@
+{
+  "USDT-ETH": {
+    "deployment": "USDT-ETH",
+    "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "owner()",
+        "on": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "result": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+        "kind": "gnosis",
+        "threshold": 3,
+        "signers": [
+          "0xac3b242e2e561da9f4ce34746e67d004e6341fa0",
+          "0xee5207d3c88562fc814496af0845b34cfd4afc8c",
+          "0x61d5a4d5bd270e59e9320243e574288e2a199fed",
+          "0x25bb61643e4881147e6aabb65e6dd45cf2904155",
+          "0x4096a34e582664f969753b34da6e72d55b3c85c1",
+          "0x4d915dd2c56814bd3db51a1da35b302bcc9c8973"
+        ]
+      }
+    ]
+  },
+  "USDC": {
+    "deployment": "USDC",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "blacklister()",
+        "on": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "result": "0x0a06be16275b95a7d2567fbdae118b36c7da78f9"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x0a06be16275b95a7d2567fbdae118b36c7da78f9",
+        "kind": "eoa",
+        "threshold": 1,
+        "signers": [
+          "0x0a06be16275b95a7d2567fbdae118b36c7da78f9"
+        ]
+      }
+    ]
+  },
+  "EURC": {
+    "deployment": "EURC",
+    "token": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "blacklister()",
+        "on": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+        "result": "0x601c97ed567253bf09a51998d53c5aa73290bd73"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x601c97ed567253bf09a51998d53c5aa73290bd73",
+        "kind": "eoa",
+        "threshold": 1,
+        "signers": [
+          "0x601c97ed567253bf09a51998d53c5aa73290bd73"
+        ]
+      }
+    ]
+  },
+  "PYUSD": {
+    "deployment": "PYUSD",
+    "token": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+    "block": 25941326,
+    "steps": [
+      {
+        "role_id": "0xe3e4f9d7569515307c0cdec302af069a93c9e33f325269bac70e6e22465a9796",
+        "holders": [
+          "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b"
+        ]
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+        "kind": "eoa",
+        "threshold": 1,
+        "signers": [
+          "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b"
+        ]
+      }
+    ]
+  },
+  "USDP": {
+    "deployment": "USDP",
+    "token": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
+    "block": 25941326,
+    "steps": [
+      {
+        "role_id": "0xe3e4f9d7569515307c0cdec302af069a93c9e33f325269bac70e6e22465a9796",
+        "holders": [
+          "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b"
+        ]
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+        "kind": "eoa",
+        "threshold": 1,
+        "signers": [
+          "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b"
+        ]
+      }
+    ]
+  },
+  "BUSD": {
+    "deployment": "BUSD",
+    "token": "0x4fabb145d64652a948d72533023f6e7a623c7c53",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "assetProtectionRole()",
+        "on": "0x4fabb145d64652a948d72533023f6e7a623c7c53",
+        "result": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+        "kind": "eoa",
+        "threshold": 1,
+        "signers": [
+          "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b"
+        ]
+      }
+    ]
+  },
+  "PAXG": {
+    "deployment": "PAXG",
+    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+    "block": 25941326,
+    "steps": [
+      {
+        "role_id": "0xe3e4f9d7569515307c0cdec302af069a93c9e33f325269bac70e6e22465a9796",
+        "holders": [
+          "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b"
+        ]
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+        "kind": "eoa",
+        "threshold": 1,
+        "signers": [
+          "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b"
+        ]
+      }
+    ]
+  },
+  "TUSD": {
+    "deployment": "TUSD",
+    "token": "0x0000000000085d4780b73119b644ae5ecd22b376",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "owner()",
+        "on": "0x0000000000085d4780b73119b644ae5ecd22b376",
+        "result": "0x0000000000075efbee23fe2de1bd0b7690883cc9"
+      },
+      {
+        "call": "owner()",
+        "on": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+        "result": "0x93fde11c8107127a80ce95100df611790e4413c9"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x93fde11c8107127a80ce95100df611790e4413c9",
+        "kind": "safe",
+        "threshold": 2,
+        "signers": [
+          "0xdb13f2a1ece32ae876ed8f2ac9e8c3671643d2e0",
+          "0x3e6bf90e716d2ca36a186168bfee5df9ea4a6c94",
+          "0x382d7a2a4847bd6c7d333bfa420b70db63b869de"
+        ]
+      }
+    ]
+  },
+  "FDUSD": {
+    "deployment": "FDUSD",
+    "token": "0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "owner()",
+        "on": "0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
+        "result": "0xfa771871d3d5c85e156d3d379e2ff7699c4d6a66"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0xfa771871d3d5c85e156d3d379e2ff7699c4d6a66",
+        "kind": "safe",
+        "threshold": 4,
+        "signers": [
+          "0x418dfc379bd6c0964d7b47f0c14fce71084811a6",
+          "0xe1bb6d44e9e9ba5f59deaa89af0970020a9a9722",
+          "0xd92b6fb17777a6e1bb7709250aa4e60472c77e7d",
+          "0x82a5aad82f309d476565ef20e9768fddd7c37231",
+          "0x1cd3586bac47e31c070fa5cdf54def0d1519daa9",
+          "0x80eef36e9963b92373da348ce1543357cbaaac62"
+        ]
+      }
+    ]
+  },
+  "RLUSD": {
+    "deployment": "RLUSD",
+    "token": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+    "block": 25941326,
+    "steps": [
+      {
+        "role_id": "0x539440820030c4994db4e31b6b800deafd503688728f932addfe7a410515c14c",
+        "holders": [
+          "0x83f7f1c6a1547afe2841943f428cf6ff28541fa9"
+        ]
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x83f7f1c6a1547afe2841943f428cf6ff28541fa9",
+        "kind": "multisign",
+        "threshold": 2,
+        "signers": [
+          "0x11b0d208078929f29301c792a174e9089ba75d4d",
+          "0x17d3ecd86e376044f00fcd5c4bc43749f3de5ea4",
+          "0x1e88672935a5aec6222d4cdcf1a1e210eda7361a",
+          "0x2a9c75e762e2f393d8113d4a7e0ec79b755d73a3",
+          "0x2abbee8057bbb0c3a3aa02e7b6a976359c120e26",
+          "0x46eb68d9ea5f69cd56b062898ae0b393fc4ccaf6",
+          "0x47501bae03f42c8d4259af144a1f21cd2601d53f",
+          "0x56ac1f1cefb46dd3ac6def85f5be834317ef454a",
+          "0x60b003b2d29e4be008b74d2226e19209988202ad",
+          "0x7637f782f804a5329f67f50512e46719671dc200",
+          "0x7bb2161de41fa3232b58c724196e34b2c4ea8a3b",
+          "0x9b56efce49d90f14b5193ed44ed0f148022fe1e2",
+          "0xa50b04d5ca1f13b40a2f240190917aea87f5c700",
+          "0xa63def7782e861a5ebc8de1df76d13e3bf752927",
+          "0xa7cdd27bfcf37c286d1ae06467617112be94a3b5",
+          "0xb87e323640254eb30f6795d9bd460071bb744986",
+          "0xc79fa305021646da887a8a783aabf6772eecff97",
+          "0xd57daf66f12e63fccb36f83c0868356ba43f27ad",
+          "0xd8e1af528960ed42c29bd9d3aa01b241235d2078",
+          "0xe25ad568ee4ad9dc4d7789bad1008704909e89e7",
+          "0xea23cc32e2eb009a0623c5faf8070bb32445fdc9",
+          "0xff9c35fbca093bdf0d589f4b407c9e33bdb6f1ea"
+        ],
+        "weights": {
+          "0x11b0d208078929f29301c792a174e9089ba75d4d": 1,
+          "0x17d3ecd86e376044f00fcd5c4bc43749f3de5ea4": 1,
+          "0x1e88672935a5aec6222d4cdcf1a1e210eda7361a": 1,
+          "0x2a9c75e762e2f393d8113d4a7e0ec79b755d73a3": 1,
+          "0x2abbee8057bbb0c3a3aa02e7b6a976359c120e26": 1,
+          "0x46eb68d9ea5f69cd56b062898ae0b393fc4ccaf6": 1,
+          "0x47501bae03f42c8d4259af144a1f21cd2601d53f": 1,
+          "0x56ac1f1cefb46dd3ac6def85f5be834317ef454a": 1,
+          "0x60b003b2d29e4be008b74d2226e19209988202ad": 1,
+          "0x7637f782f804a5329f67f50512e46719671dc200": 1,
+          "0x7bb2161de41fa3232b58c724196e34b2c4ea8a3b": 1,
+          "0x9b56efce49d90f14b5193ed44ed0f148022fe1e2": 1,
+          "0xa50b04d5ca1f13b40a2f240190917aea87f5c700": 1,
+          "0xa63def7782e861a5ebc8de1df76d13e3bf752927": 1,
+          "0xa7cdd27bfcf37c286d1ae06467617112be94a3b5": 1,
+          "0xb87e323640254eb30f6795d9bd460071bb744986": 1,
+          "0xc79fa305021646da887a8a783aabf6772eecff97": 1,
+          "0xd57daf66f12e63fccb36f83c0868356ba43f27ad": 1,
+          "0xd8e1af528960ed42c29bd9d3aa01b241235d2078": 1,
+          "0xe25ad568ee4ad9dc4d7789bad1008704909e89e7": 1,
+          "0xea23cc32e2eb009a0623c5faf8070bb32445fdc9": 1,
+          "0xff9c35fbca093bdf0d589f4b407c9e33bdb6f1ea": 1
+        }
+      }
+    ]
+  },
+  "USDY": {
+    "deployment": "USDY",
+    "token": "0x96f6ef951840721adbf46ac996b59e0235cb985c",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "blocklist()",
+        "on": "0x96f6ef951840721adbf46ac996b59e0235cb985c",
+        "result": "0xd8c8174691d936e2c80114ec449037b13421b0a8"
+      },
+      {
+        "call": "owner()",
+        "on": "0xd8c8174691d936e2c80114ec449037b13421b0a8",
+        "result": "0x99ca4f54f6bb1c36c662e7c404f517d150fd1173"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x99ca4f54f6bb1c36c662e7c404f517d150fd1173",
+        "kind": "safe",
+        "threshold": 1,
+        "signers": [
+          "0xae8224d6439b7bdcc97b97190183acd23c895416",
+          "0x72bb40789689fd27c9edc6b2ba6ffcdb2a509afd"
+        ]
+      }
+    ]
+  },
+  "WBTC": {
+    "deployment": "WBTC",
+    "token": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "owner()",
+        "on": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "result": "0xca06411bd7a7296d7dbdd0050dfc846e95febeb7"
+      },
+      {
+        "call": "owner()",
+        "on": "0xca06411bd7a7296d7dbdd0050dfc846e95febeb7",
+        "result": "0x972eed35781f09987a5c40f761f6a24623c570de"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x972eed35781f09987a5c40f761f6a24623c570de",
+        "kind": "gnosis",
+        "threshold": 6,
+        "signers": [
+          "0x512fce9b07ce64590849115ee6b32fd40ec0f5f3",
+          "0x157b1e5ba2302308461f64a8606f2d5970df129e",
+          "0xcbf19d8f01146e3ec89aed604485fabefa66b268",
+          "0x65ce9dc44591d3b35c6c47b0a42baeb7191a9d11",
+          "0xa9e777d56c0ad861f6a03967e080e767ad8d39b6",
+          "0xd00e0079b8cab524f3fa20ea879a7736e512a5fc",
+          "0x0940c5bcaae6e9fbd22e869c2a3cd7a21604ed8d",
+          "0xd3a12abee178795b9ef94791168826933d9f08d4",
+          "0xa2f5e57800da954be440fcafcb02bf2b3fb5adb7",
+          "0x7e25156df6cfc563b5811ef7214d092e660483c8"
+        ]
+      }
+    ]
+  },
+  "GUSD": {
+    "deployment": "GUSD",
+    "token": "0x056fd409e1d7a124bd7017459dfea2f387b6d5cd",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "erc20Impl()",
+        "on": "0x056fd409e1d7a124bd7017459dfea2f387b6d5cd",
+        "result": "0x6704ba24b8640bccee6bf2fd276a6a1b8edf4ade"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0x6704ba24b8640bccee6bf2fd276a6a1b8edf4ade",
+        "kind": "contract",
+        "threshold": null,
+        "signers": null
+      }
+    ]
+  },
+  "USDe": {
+    "deployment": "USDe",
+    "token": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+    "block": 25941326,
+    "steps": [
+      {
+        "call": "owner()",
+        "on": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+        "result": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94"
+      }
+    ],
+    "gates": [
+      {
+        "address": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+        "kind": "contract",
+        "threshold": null,
+        "signers": null
+      }
+    ]
+  },
+  "DAI": {
+    "deployment": "DAI",
+    "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
+    "block": 25941326,
+    "steps": [],
+    "gates": []
+  }
+}

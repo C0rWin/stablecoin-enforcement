@@ -1,0 +1,18 @@
+[project]
+name = "stablecoin-enforcement"
+version = "1.0.0"
+description = "Measurement code for stablecoin freezing authority, approval timing and post-freeze outcomes"
+requires-python = "==3.12.*"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "base58>=2.1.1",
+    "ijson>=3.3",
+    "loguru>=0.7.3",
+    "matplotlib>=3.10.8",
+    "numpy>=2.0",
+    "requests>=2.32.5",
+    "scipy>=1.17.1",
+    "tqdm>=4.67.1",
+    "web3>=7.13.0",
+]

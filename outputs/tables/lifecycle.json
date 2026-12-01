@@ -1,0 +1,29 @@
+{
+  "cutoff_ts": 1788904221,
+  "eth": {
+    "first_freeze_addresses": 3099,
+    "freeze_events": 3109,
+    "first_release": 335,
+    "first_destruction": 1179,
+    "censored_at_cutoff": 1585,
+    "censored_pct": 51.1,
+    "one_year_release_pct": 5.7,
+    "one_year_destruction_pct": 34.8,
+    "at_risk_before_one_year": 1394,
+    "same_block_exits": 17,
+    "sequential_replay_mismatches": 0
+  },
+  "tron": {
+    "first_freeze_addresses": 8272,
+    "freeze_events": 8302,
+    "first_release": 964,
+    "first_destruction": 1129,
+    "censored_at_cutoff": 6179,
+    "censored_pct": 74.7,
+    "one_year_release_pct": 11.8,
+    "one_year_destruction_pct": 14.4,
+    "at_risk_before_one_year": 3528,
+    "same_block_exits": 2,
+    "sequential_replay_mismatches": 0
+  }
+}
